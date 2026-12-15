@@ -6,3 +6,10 @@ Runtime: phonon-tts 0.9.0 (MIT OR Apache-2.0), built on Pocket TTS and the Mimi 
 
 Files: model.q8.gguf (74,553,568 bytes), config.json, tokenizer.json, default-voice.safetensors.
 Redistributed unmodified for the sawti app (free, non-commercial).
+
+Project rule (sawti):
+- This pack is non-commercial. Any build of the sawti app that ships it stays free:
+  no price, no subscription, no paid tier, and nothing sold that includes it.
+- If the app is ever sold or monetised, this pack must be replaced first: a model whose
+  licence allows commercial use, or Gamal's own recorded voice only.
+- Attribution shown in the app and on the pack page: Phonon (Gradium), CC BY-NC 4.0.
