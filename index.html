@@ -17,15 +17,14 @@ h1{font-size:22px;margin:6px 0 4px}
 .card p:last-child{margin:0}
 h2{font-size:16px;margin:0 0 12px}
 ul{list-style:none;margin:0;padding:0}
-li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--line);flex-wrap:wrap}
+li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
 li:first-child{border-top:0;padding-top:2px}
 .fname{display:block;font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;direction:ltr;text-align:right;color:var(--ink);word-break:break-all}
 .desc{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}
-.act{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.size{font-size:14px}
-.bytes{color:var(--mut);font-size:11.5px;font-variant-numeric:tabular-nums;direction:ltr}
+.meta{min-width:0;flex:1 1 auto}
+.size{display:block;font-size:13px;color:var(--ink);margin-top:3px}
 .n{unicode-bidi:isolate;direction:ltr}
-.dl{display:inline-block;padding:7px 14px;border-radius:10px;background:var(--teal);color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+.dl{flex:0 0 auto;display:inline-block;padding:8px 16px;border-radius:10px;background:var(--teal);color:#fff;text-decoration:none;font-size:14px;font-weight:600}
 .dl:hover{opacity:.9}
 .tot{margin:12px 0 0;color:var(--mut);font-size:13px;border-top:1px solid var(--line);padding-top:11px}
 .lic{color:var(--mut);font-size:13px;line-height:1.8}
@@ -35,9 +34,7 @@ footer{text-align:center;color:var(--mut);font-size:13px;margin-top:18px}
 <body>
 <div class="wrap">
   <h1>حزمة الصوت الطبيعي</h1>
-  <p class="sub">الملفات التي يستخدمها تطبيق «صوتي».</p>
-
-  <div class="card">
+    <div class="card">
     <p>هذه ملفات الصوت الطبيعي التي يستخدمها تطبيق «صوتي».</p>
     <p>لا حاجة إلى تنزيلها يدوياً: التطبيق ينزّلها تلقائياً عند الضغط على «نزّل الحزمة» في تبويب «صوتي».</p>
   </div>
@@ -45,17 +42,17 @@ footer{text-align:center;color:var(--mut);font-size:13px;margin-top:18px}
   <div class="card">
     <h2>الملفات</h2>
     <ul>
-        <li><div class="meta"><span class="fname" dir="ltr">model.q8.gguf</span><span class="desc">أوزان الموديل، النسخة المضغوطة q8</span></div><div class="act"><span class="size"><span class="n">71.1 ميجا</span></span><span class="bytes"><span class="n">74,553,568</span> بايت</span><a class="dl" href="./model.q8.gguf" download>تنزيل</a></div></li>
-        <li><div class="meta"><span class="fname" dir="ltr">tokenizer.json</span><span class="desc">تقطيع النص إلى وحدات</span></div><div class="act"><span class="size"><span class="n">279 ك.ب</span></span><span class="bytes"><span class="n">285,221</span> بايت</span><a class="dl" href="./tokenizer.json" download>تنزيل</a></div></li>
-        <li><div class="meta"><span class="fname" dir="ltr">config.json</span><span class="desc">إعدادات الموديل</span></div><div class="act"><span class="size"><span class="n">4 ك.ب</span></span><span class="bytes"><span class="n">4,241</span> بايت</span><a class="dl" href="./config.json" download>تنزيل</a></div></li>
-        <li><div class="meta"><span class="fname" dir="ltr">default-voice.safetensors</span><span class="desc">بصمة الصوت الافتراضي</span></div><div class="act"><span class="size"><span class="n">250 ك.ب</span></span><span class="bytes"><span class="n">256,136</span> بايت</span><a class="dl" href="./default-voice.safetensors" download>تنزيل</a></div></li>
-        <li><div class="meta"><span class="fname" dir="ltr">NOTICE.txt</span><span class="desc">إشعارات الترخيص</span></div><div class="act"><span class="size"><span class="n">1 ك.ب</span></span><span class="bytes"><span class="n">514</span> بايت</span><a class="dl" href="./NOTICE.txt" download>تنزيل</a></div></li>
+      <li><div class="meta"><span class="fname" dir="ltr">model.q8.gguf</span><span class="desc">أوزان الموديل، النسخة المضغوطة q8</span><span class="size"><span class="n">71.1 ميجا</span> · <span class="n">74,553,568</span> بايت</span></div><a class="dl" href="./model.q8.gguf" download>تنزيل</a></li>
+      <li><div class="meta"><span class="fname" dir="ltr">tokenizer.json</span><span class="desc">تقطيع النص إلى وحدات</span><span class="size"><span class="n">279 ك.ب</span> · <span class="n">285,221</span> بايت</span></div><a class="dl" href="./tokenizer.json" download>تنزيل</a></li>
+      <li><div class="meta"><span class="fname" dir="ltr">config.json</span><span class="desc">إعدادات الموديل</span><span class="size"><span class="n">4 ك.ب</span> · <span class="n">4,241</span> بايت</span></div><a class="dl" href="./config.json" download>تنزيل</a></li>
+      <li><div class="meta"><span class="fname" dir="ltr">default-voice.safetensors</span><span class="desc">بصمة الصوت الافتراضي</span><span class="size"><span class="n">250 ك.ب</span> · <span class="n">256,136</span> بايت</span></div><a class="dl" href="./default-voice.safetensors" download>تنزيل</a></li>
+      <li><div class="meta"><span class="fname" dir="ltr">NOTICE.txt</span><span class="desc">إشعارات الترخيص</span><span class="size"><span class="n">1 ك.ب</span> · <span class="n">514</span> بايت</span></div><a class="dl" href="./NOTICE.txt" download>تنزيل</a></li>
     </ul>
     <p class="tot">المجموع: <span class="n">75,099,680</span> بايت (<span class="n">71.6 ميجا</span>)</p>
   </div>
 
   <div class="card lic">
-    الصوت من Phonon (Gradium)، برخصة CC BY-NC 4.0: الاستخدام غير التجاري فقط.
+    الصوت من <span dir="ltr" class="n">Phonon (Gradium)</span>، برخصة <span dir="ltr" class="n">CC BY-NC 4.0</span>: الاستخدام غير التجاري فقط.
   </div>
 
   <footer>© جمال 2026</footer>
